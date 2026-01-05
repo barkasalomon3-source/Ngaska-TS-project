@@ -1,0 +1,14 @@
+{
+  "name": "ngaska-cedric-event-app",
+  "version": "1.0.0",
+  "description": "A simple event management app by Ngaska Cedric.",
+  "main": "index.html",
+  "scripts": {
+    "build": "tsc",
+    "start": "live-server"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "typescript": "^4.9.5"
+  }
+}

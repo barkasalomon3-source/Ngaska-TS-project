@@ -1,0 +1,8 @@
+# Dependencies
+node_modules/
+
+# Output folder
+dist/
+
+# Logs
+*.log

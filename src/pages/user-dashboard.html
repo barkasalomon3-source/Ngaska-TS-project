@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Dashboard - Ngaska Cedric</title>
+    <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+    <header class="ngaska-header">
+        <h1>My Dashboard</h1>
+        <nav>
+            <a href="/index.html">Home</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </header>
+
+    <main class="ngaska-main-container">
+        <section>
+            <h2 id="userInfo">Welcome!</h2>
+            <p>Here are the events you are registered for:</p>
+        </section>
+
+        <section>
+            <h3>My Registered Events</h3>
+            <div id="myEventsList" class="cedric-event-grid">
+                <!-- User's events will be loaded here -->
+            </div>
+        </section>
+    </main>
+    
+    <div id="messageBox"></div>
+    <script type="module" src="/dist/main.js"></script>
+</body>
+</html>

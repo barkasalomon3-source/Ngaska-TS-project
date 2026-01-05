@@ -1,0 +1,346 @@
+/* --- GLOBAL RESET & TYPOGRAPHY --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- HEADER --- */
+.ngaska-header {
+    background: linear-gradient(90deg, #0056b3, #007bff);
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.ngaska-header h1 {
+    font-size: 1.8rem;
+}
+.ngaska-header nav a, .ngaska-header nav button {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    padding: 8px 16px;
+    border-radius: 5px;
+    border: 1px solid white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.ngaska-header nav a:hover, .ngaska-header nav button:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+/* --- MESSAGE BOX --- */
+#messageBox {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #fff;
+    z-index: 9999;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+#messageBox.success { background-color: #28a745; }
+#messageBox.error { background-color: #dc3545; }
+
+/* --- MAIN CONTAINER --- */
+.ngaska-main-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* --- LOGIN & REGISTER PAGES --- */
+.login-page, .register-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to right, #007bff, #00aaff);
+}
+.cedric-login-box, .cedric-register-box {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    width: 100%;
+    max-width: 400px;
+    transition: transform 0.3s;
+}
+.cedric-login-box:hover, .cedric-register-box:hover {
+    transform: translateY(-5px);
+}
+.cedric-login-box h1, .cedric-register-box h1 {
+    text-align: center;
+    color: #007bff;
+    margin-bottom: 25px;
+}
+
+/* --- FORMS --- */
+.cedric-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+}
+.cedric-form input, .cedric-form textarea, .cedric-form select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+.cedric-form input:focus, .cedric-form textarea:focus, .cedric-form select:focus {
+    border-color: #007bff;
+    outline: none;
+}
+.cedric-form button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.cedric-form button:hover {
+    background-color: #0056b3;
+}
+
+/* --- EVENT GRID & CARDS --- */
+.cedric-event-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+.ngaska-event-card-public, .cedric-event-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.ngaska-event-card-public:hover, .cedric-event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.ngaska-event-card-public h3, .cedric-event-card h3 {
+    margin-top: 0;
+    color: #007bff;
+}
+.cedric-detail-btn, .ngaska-delete-btn, .ngaska-edit-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+.cedric-detail-btn { background-color: #28a745; }
+.cedric-detail-btn:hover { background-color: #218838; }
+.ngaska-delete-btn { background-color: #dc3545; }
+.ngaska-delete-btn:hover { background-color: #b02a37; }
+.ngaska-edit-btn { background-color: #ffc107; color: #333; }
+.ngaska-edit-btn:hover { background-color: #e0a800; }
+
+/* --- FILTERS --- */
+.cedric-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    background: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+.cedric-filters label { font-weight: 600; }
+.cedric-filters select {
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* --- EVENT DETAIL PAGE --- */
+#eventDetailContainer {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+#eventDetailContainer ul { list-style: none; padding: 0; }
+#eventDetailContainer li {
+    padding: 12px;
+    background: #f1f4ff;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+#eventDetailContainer li strong { color: #007bff; }
+
+/* --- REGISTRATION FORM --- */
+.cedric-registration-form {
+    background: #f0f4ff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+.cedric-registration-form label {
+    font-weight: 600;
+    margin-top: 10px;
+}
+.cedric-registration-form input {
+    margin-bottom: 15px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+.cedric-registration-form button {
+    background-color: #007bff;
+    color: white;
+    border-radius: 8px;
+    padding: 12px 15px;
+    cursor: pointer;
+    border: none;
+    font-weight: 600;
+}
+.cedric-registration-form button:hover {
+    background-color: #0056b3;
+}
+/* --- PAGE LOGIN / REGISTER / ADMIN --- */
+body.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to right, #007bff, #00aaff);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- FORM BOX --- */
+.cedric-login-box {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+    transition: transform 0.3s;
+}
+.cedric-login-box:hover {
+    transform: translateY(-5px);
+}
+
+/* --- HEADINGS --- */
+.cedric-login-box h1 {
+    font-size: 1.8rem;
+    color: #007bff;
+    margin-bottom: 25px;
+}
+
+/* --- FORM ELEMENTS --- */
+.cedric-login-box form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    text-align: left;
+}
+.cedric-login-box form input {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+.cedric-login-box form input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* --- BUTTON --- */
+.cedric-login-box form button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.cedric-login-box form button:hover {
+    background-color: #0056b3;
+}
+
+/* --- LINKS --- */
+.cedric-login-box p {
+    margin-top: 20px;
+    font-size: 14px;
+}
+.cedric-login-box p a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 600;
+}
+.cedric-login-box p a:hover {
+    text-decoration: underline;
+}
+
+/* --- BACK TO HOME LINK --- */
+.cedric-login-box .back-home {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 6px 12px;
+    background-color: #6c757d;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+.cedric-login-box .back-home:hover {
+    background-color: #5a6268;
+}
+
+/* --- MESSAGE BOX --- */
+#messageBox {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #fff;
+    z-index: 9999;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+#messageBox.success { background-color: #28a745; }
+#messageBox.error { background-color: #dc3545; }

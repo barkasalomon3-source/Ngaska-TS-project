@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Manager - Ngaska Cedric</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header class="ngaska-header">
+        <h1>Event Manager</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="src/pages/user-login.html">User Login</a>
+            <a href="src/pages/register.html">Register</a>
+            <a href="src/pages/admin-login.html">Admin Login</a>
+        </nav>
+    </header>
+    <!-- ... (rest of the file is the same) ... -->
+    <main class="ngaska-main-container">
+        <h2>Upcoming Events</h2>
+        
+        <div class="cedric-filters">
+            <label for="categoryFilter">Filter by Category:</label>
+            <select id="categoryFilter">
+                <option value="all">All</option>
+                <option value="social">Social</option>
+                <option value="workshop">Workshop</option>
+                <option value="sport">Sport</option>
+            </select>
+
+            <label for="dateFilter">Filter by Date:</label>
+            <select id="dateFilter">
+                <option value="all">All</option>
+                <option value="future">Future</option>
+                <option value="past">Past</option>
+            </select>
+        </div>
+
+        <div id="eventsGrid" class="cedric-event-grid">
+            <!-- Events will be loaded here by TypeScript -->
+        </div>
+    </main>
+
+    <div id="messageBox"></div>
+    
+    <script type="module" src="/dist/main.js"></script>
+</body>
+</html>

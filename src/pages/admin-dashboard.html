@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard - Ngaska Cedric</title>
+    <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+    <header class="ngaska-header">
+        <h1>Admin Dashboard</h1>
+        <nav>
+            <a href="/index.html">Home</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </header>
+
+    <main class="ngaska-main-container">
+        <section>
+            <h2>Create a New Event</h2>
+            <form id="createEventForm" class="cedric-form">
+                <label for="title">Event Title:</label>
+                <input type="text" id="title" required>
+
+                <label for="description">Description:</label>
+                <textarea id="description" required></textarea>
+
+                <label for="date">Date:</label>
+                <input type="date" id="date" required>
+
+                <label for="location">Location:</label>
+                <input type="text" id="location" required>
+
+                <label for="category">Category:</label>
+                <select id="category" required>
+                    <option value="social">Social</option>
+                    <option value="workshop">Workshop</option>
+                    <option value="sport">Sport</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="capacity">Max Capacity:</label>
+                <input type="number" id="capacity" required>
+
+                <button type="submit">Create Event</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Manage Existing Events</h2>
+            <div id="eventsListContainer">
+                 <!-- Events list will be loaded here by TypeScript -->
+            </div>
+        </section>
+    </main>
+    
+    <div id="messageBox"></div>
+    <script type="module" src="/dist/main.js"></script>
+</body>
+</html>
